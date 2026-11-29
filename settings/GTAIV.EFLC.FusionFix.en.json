@@ -153,6 +153,8 @@
   "MISC.AutoCenterCamera.description": "With a controller, the camera levels itself on foot and turns behind the vehicle. Off keeps the angle you set.",
   "MISC.GuidedLadderCamera": "Guided Ladder Camera",
   "MISC.GuidedLadderCamera.description": "Follows the player's height on ladders, limits horizontal orbit and adjusts framing. Works with manual and automatic ladder entry.",
+  "MISC.InvertLookX": "Invert Look Horizontally",
+  "MISC.InvertLookX.description": "Reverses left and right on the controller's camera stick.",
   "MISC.AutoClimbLaddersRange": "Auto Climb Ladders Search Range",
   "MISC.AutoClimbLaddersRange.description": "Maximum ladder search distance for automatic entry, in metres. Movement and mounting checks still apply. Manual entry uses 4.0.",
   "MISC.BrakeLightsWhenStopped": "Brake Lights When Stopped",

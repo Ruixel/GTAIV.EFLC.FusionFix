@@ -2475,6 +2475,7 @@ public:
             { "PREF_PADCAMTURNSPEEDVEH",     "MISC.CameraTurnSpeedPadInCar" },
             { "PREF_PADLOOKSENSITIVITY",     "MISC.PadLookSensitivity" },
             { "PREF_PADAIMSENSITIVITY",      "MISC.PadAimSensitivity" },
+            { "PREF_INVERTLOOKX",            "MISC.InvertLookX" },
             { "PREF_MOUSEAIMSENSITIVITY",    "MISC.MouseAimSensitivity" },
             { "PREF_NOWARDROBEFADING",       "MISC.DisableWardrobeTransition" },
             { "PREF_STOPTAXI",               "MISC.InstantStopTaxi" },
@@ -2572,6 +2573,7 @@ public:
             constexpr auto sensitivity = "PREF_CONTROLLER_SENSITIVITY";
             AddSetting(screen, "MISC.PadLookSensitivity", sensitivity);
             AddSetting(screen, "MISC.PadAimSensitivity", sensitivity);
+            AddSetting(screen, "MISC.InvertLookX", sensitivity);
             if (screen == MenuScreen::ControllerOptions)
             {
                 AddEmptyLine(screen, sensitivity);

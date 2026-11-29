@@ -153,6 +153,8 @@
   "MISC.AutoCenterCamera.description": "Mit Controller richtet sich die Kamera zu Fuß waagerecht und im Fahrzeug nach hinten aus. Aus behält den eingestellten Winkel.",
   "MISC.GuidedLadderCamera": "Geführte Leiterkamera",
   "MISC.GuidedLadderCamera.description": "Folgt auf Leitern der Höhe des Spielers, begrenzt die horizontale Drehung und passt den Bildausschnitt an. Gilt für manuelles und automatisches Besteigen.",
+  "MISC.InvertLookX": "Horizontale Kamerasteuerung umkehren",
+  "MISC.InvertLookX.description": "Kehrt links und rechts des Kamerasticks am Controller um.",
   "MISC.AutoClimbLaddersRange": "Suchradius für automatisches Leiterklettern",
   "MISC.AutoClimbLaddersRange.description": "Maximale Suchentfernung für den automatischen Leitereinstieg in Metern. Bewegungs- und Einstiegsprüfungen gelten weiterhin. Manueller Einstieg verwendet 4.0.",
   "MISC.BrakeLightsWhenStopped": "Bremslichter im Stand",

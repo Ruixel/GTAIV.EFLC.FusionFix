@@ -153,6 +153,8 @@
   "MISC.AutoCenterCamera.description": "Con mando, la cámara se nivela a pie y se centra detrás del vehículo. No mantiene el ángulo elegido.",
   "MISC.GuidedLadderCamera": "Cámara guiada en escaleras de mano",
   "MISC.GuidedLadderCamera.description": "Sigue la altura del jugador en las escaleras de mano, limita el giro horizontal y ajusta el encuadre. Funciona al subir manual o automáticamente.",
+  "MISC.InvertLookX": "Invertir vista horizontal",
+  "MISC.InvertLookX.description": "Invierte izquierda y derecha del stick de cámara del mando.",
   "MISC.AutoClimbLaddersRange": "Alcance de búsqueda de escalada automática",
   "MISC.AutoClimbLaddersRange.description": "Distancia máxima de búsqueda de escaleras para la entrada automática, en metros. Se siguen comprobando el movimiento y la entrada. La entrada manual usa 4.0.",
   "MISC.BrakeLightsWhenStopped": "Luces de freno al detenerse",

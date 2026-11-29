@@ -153,6 +153,8 @@
   "MISC.AutoCenterCamera.description": "コントローラー使用時、徒歩ではカメラが水平に戻り、車両では後方に回ります。オフでは設定した角度を保ちます。",
   "MISC.GuidedLadderCamera": "はしごのカメラ補助",
   "MISC.GuidedLadderCamera.description": "はしご上でプレイヤーの高さに追従し、水平方向の回転を制限して構図を調整します。手動と自動のどちらのはしご登りにも適用されます。",
+  "MISC.InvertLookX": "視点操作の左右反転",
+  "MISC.InvertLookX.description": "コントローラーのカメラ用スティックの左右を反転します。",
   "MISC.AutoClimbLaddersRange": "自動はしご登りの検索範囲",
   "MISC.AutoClimbLaddersRange.description": "自動ではしごに登るための最大検索距離（メートル）。移動方向や登れるかどうかの判定は引き続き行われます。手動操作では4.0を使用します。",
   "MISC.BrakeLightsWhenStopped": "停車時のブレーキランプ",

@@ -372,6 +372,11 @@
       "page": "gamepad", "control": [ "slider" ]
     },
     {
+      "id": "MISC.InvertLookX", "type": "bool", "default": 0,
+      "label": "@MISC.InvertLookX", "description": "@MISC.InvertLookX.description",
+      "page": "gamepad", "control": [ "switch", "cycler" ]
+    },
+    {
       "id": "MISC.AutoCenterCamera", "type": "bool", "default": 1,
       "label": "@Auto Center Cam", "description": "@MISC.AutoCenterCamera.description",
       "page": "gamepad", "group": "@group.camera", "control": [ "switch", "cycler" ]
